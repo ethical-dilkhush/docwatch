@@ -36,18 +36,17 @@ docwatch ./docs --show-events
 ## Project structure
 ```
 docwatch/
-  docwatch/
-    __init__.py
-    cli.py
-    models.py
-    reporter.py
-    scanner.py
-  tests/
-    test_scanner.py
-    test_cli.py
-  pyproject.toml
-  README.md
-  .gitignore
+  __init__.py
+  cli.py
+  models.py
+  reporter.py
+  scanner.py
+tests/
+  test_cli.py
+  test_scanner.py
+pyproject.toml
+README.md
+.gitignore
 ```
 
 ## Tags / keywords
